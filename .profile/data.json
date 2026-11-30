@@ -1,8 +1,8 @@
 {
- "key": "9fb99a9e",
+ "key": "cc8c41d",
  "stars": 8,
- "contributions": 199,
- "repos": 8,
+ "contributions": 205,
+ "repos": 9,
  "followers": 0,
  "languages": [
   [
@@ -14,16 +14,16 @@
    661449
   ],
   [
+   "CSS",
+   263647
+  ],
+  [
    "Python",
    260964
   ],
   [
    "Rust",
    210327
-  ],
-  [
-   "CSS",
-   119879
   ],
   [
    "JavaScript",
@@ -113,9 +113,13 @@
    {
     "c": 1,
     "day": 29,
+    "today": false
+   },
+   {
+    "c": 6,
+    "day": 30,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -124,8 +128,8 @@
   ]
  ],
  "streak": {
-  "current": 14,
-  "longest": 14
+  "current": 15,
+  "longest": 15
  },
  "pins": [
   {
@@ -223,6 +227,26 @@
     "vanilla-javascript",
     "multilingual",
     "open-source"
+   ]
+  },
+  {
+   "name": "linux-classic",
+   "url": "https://github.com/ikhlasulov/linux-classic",
+   "text": "A Windows 95-style desktop theme for Xfce 4.16",
+   "fork": false,
+   "stars": 0,
+   "language": "CSS",
+   "topics": [
+    "chicago95",
+    "cursor-theme",
+    "gtk-theme",
+    "icon-theme",
+    "linux",
+    "pixel-fonts",
+    "retro",
+    "windows95",
+    "xfce",
+    "xfce-theme"
    ]
   },
   {
