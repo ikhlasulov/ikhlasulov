@@ -1,8 +1,8 @@
 {
- "key": "60a75f9d",
+ "key": "6eb449bb",
  "stars": 8,
- "contributions": 208,
- "repos": 9,
+ "contributions": 214,
+ "repos": 10,
  "followers": 0,
  "languages": [
   [
@@ -14,12 +14,12 @@
    661449
   ],
   [
-   "CSS",
-   263647
+   "Python",
+   273340
   ],
   [
-   "Python",
-   260964
+   "CSS",
+   263647
   ],
   [
    "Rust",
@@ -30,8 +30,8 @@
    118999
   ],
   [
-   "CMake",
-   15530
+   "C",
+   37072
   ]
  ],
  "days": [
@@ -121,19 +121,23 @@
     "today": false
    },
    {
-    "c": 3,
+    "c": 4,
     "day": 1,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 2,
     "today": true
    },
-   null,
    null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 16,
-  "longest": 16
+  "current": 17,
+  "longest": 17
  },
  "pins": [
   {
@@ -231,6 +235,23 @@
     "vanilla-javascript",
     "multilingual",
     "open-source"
+   ]
+  },
+  {
+   "name": "lockon-flaming-cliffs-linux",
+   "url": "https://github.com/ikhlasulov/lockon-flaming-cliffs-linux",
+   "text": "Lock On: Горячие скалы 1.1 (1C) + патч 1.12b + No-CD — установщик для Linux: Wine 9.21 (Kron4ek) + DXVK, один клик",
+   "fork": false,
+   "stars": 0,
+   "language": "C",
+   "topics": [
+    "1c",
+    "dxvk",
+    "linux",
+    "lockon",
+    "wine",
+    "aviasimulator",
+    "flaming-cliffs"
    ]
   },
   {
