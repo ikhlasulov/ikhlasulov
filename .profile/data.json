@@ -1,7 +1,7 @@
 {
- "key": "6eb449bb",
+ "key": "5dbb2d2a",
  "stars": 8,
- "contributions": 214,
+ "contributions": 225,
  "repos": 10,
  "followers": 0,
  "languages": [
@@ -11,11 +11,11 @@
   ],
   [
    "C++",
-   661449
+   661451
   ],
   [
    "Python",
-   273340
+   266675
   ],
   [
    "CSS",
@@ -23,7 +23,7 @@
   ],
   [
    "Rust",
-   210327
+   211998
   ],
   [
    "JavaScript",
@@ -31,7 +31,7 @@
   ],
   [
    "C",
-   37072
+   80112
   ]
  ],
  "days": [
@@ -128,16 +128,20 @@
    {
     "c": 5,
     "day": 2,
+    "today": false
+   },
+   {
+    "c": 11,
+    "day": 3,
     "today": true
    },
-   null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 17,
-  "longest": 17
+  "current": 18,
+  "longest": 18
  },
  "pins": [
   {
@@ -240,7 +244,7 @@
   {
    "name": "lockon-flaming-cliffs-linux",
    "url": "https://github.com/ikhlasulov/lockon-flaming-cliffs-linux",
-   "text": "Lock On: Горячие скалы 1.1 (1C) + патч 1.12b + No-CD — установщик для Linux: Wine 9.21 (Kron4ek) + DXVK, один клик",
+   "text": "Wine 9.21 + DXVK compatibility layer for Lock On: Горячие скалы 1.1 (1C) on Linux.",
    "fork": false,
    "stars": 0,
    "language": "C",
@@ -250,8 +254,10 @@
     "linux",
     "lockon",
     "wine",
-    "aviasimulator",
-    "flaming-cliffs"
+    "flaming-cliffs",
+    "compatibility-layer",
+    "eagle-dynamics",
+    "flight-simulator"
    ]
   },
   {
