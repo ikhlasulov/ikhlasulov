@@ -1,7 +1,7 @@
 {
- "key": "5dbb2d2a",
- "stars": 8,
- "contributions": 225,
+ "key": "6aa95fe6",
+ "stars": 9,
+ "contributions": 239,
  "repos": 10,
  "followers": 0,
  "languages": [
@@ -11,19 +11,19 @@
   ],
   [
    "C++",
-   661451
+   690662
   ],
   [
    "Python",
-   266675
+   294484
+  ],
+  [
+   "Rust",
+   277151
   ],
   [
    "CSS",
    263647
-  ],
-  [
-   "Rust",
-   211998
   ],
   [
    "JavaScript",
@@ -133,15 +133,19 @@
    {
     "c": 11,
     "day": 3,
+    "today": false
+   },
+   {
+    "c": 14,
+    "day": 4,
     "today": true
    },
-   null,
    null
   ]
  ],
  "streak": {
-  "current": 18,
-  "longest": 18
+  "current": 19,
+  "longest": 19
  },
  "pins": [
   {
@@ -242,6 +246,26 @@
    ]
   },
   {
+   "name": "linux-classic",
+   "url": "https://github.com/ikhlasulov/linux-classic",
+   "text": "A Windows 95-style desktop theme for Xfce 4.16",
+   "fork": false,
+   "stars": 1,
+   "language": "CSS",
+   "topics": [
+    "chicago95",
+    "cursor-theme",
+    "gtk-theme",
+    "icon-theme",
+    "linux",
+    "pixel-fonts",
+    "retro",
+    "windows95",
+    "xfce",
+    "xfce-theme"
+   ]
+  },
+  {
    "name": "lockon-flaming-cliffs-linux",
    "url": "https://github.com/ikhlasulov/lockon-flaming-cliffs-linux",
    "text": "Wine 9.21 + DXVK compatibility layer for Lock On: Горячие скалы 1.1 (1C) on Linux.",
@@ -258,26 +282,6 @@
     "compatibility-layer",
     "eagle-dynamics",
     "flight-simulator"
-   ]
-  },
-  {
-   "name": "linux-classic",
-   "url": "https://github.com/ikhlasulov/linux-classic",
-   "text": "A Windows 95-style desktop theme for Xfce 4.16",
-   "fork": false,
-   "stars": 0,
-   "language": "CSS",
-   "topics": [
-    "chicago95",
-    "cursor-theme",
-    "gtk-theme",
-    "icon-theme",
-    "linux",
-    "pixel-fonts",
-    "retro",
-    "windows95",
-    "xfce",
-    "xfce-theme"
    ]
   },
   {
