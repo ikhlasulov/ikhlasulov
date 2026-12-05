@@ -1,25 +1,25 @@
 {
- "key": "1f274303",
- "stars": 9,
- "contributions": 246,
+ "key": "d96d1e5c",
+ "stars": 11,
+ "contributions": 250,
  "repos": 10,
  "followers": 0,
  "languages": [
   [
    "HTML",
-   3593486
+   4211688
   ],
   [
    "C++",
    695154
   ],
   [
-   "Rust",
-   299200
+   "Python",
+   354147
   ],
   [
-   "Python",
-   294484
+   "Rust",
+   339458
   ],
   [
    "CSS",
@@ -141,7 +141,7 @@
     "today": false
    },
    {
-    "c": 6,
+    "c": 10,
     "day": 5,
     "today": true
    }
@@ -157,7 +157,7 @@
    "url": "https://github.com/ikhlasulov/namaz",
    "text": "Namaz — prayer times, Qibla and Hijri calendar for Linux (Rust + Qt 6)",
    "fork": false,
-   "stars": 0,
+   "stars": 2,
    "language": "C++",
    "topics": [
     "athan",
@@ -250,6 +250,26 @@
    ]
   },
   {
+   "name": "namaz",
+   "url": "https://github.com/ikhlasulov/namaz",
+   "text": "Namaz — prayer times, Qibla and Hijri calendar for Linux (Rust + Qt 6)",
+   "fork": false,
+   "stars": 2,
+   "language": "C++",
+   "topics": [
+    "athan",
+    "flatpak",
+    "hijri",
+    "islam",
+    "kde",
+    "namaz",
+    "prayer-times",
+    "qibla",
+    "qt6",
+    "rust"
+   ]
+  },
+  {
    "name": "linux-classic",
    "url": "https://github.com/ikhlasulov/linux-classic",
    "text": "A Windows 95-style desktop theme for Xfce 4.16",
@@ -334,26 +354,6 @@
     "philosophy",
     "russian",
     "static-site"
-   ]
-  },
-  {
-   "name": "namaz",
-   "url": "https://github.com/ikhlasulov/namaz",
-   "text": "Namaz — prayer times, Qibla and Hijri calendar for Linux (Rust + Qt 6)",
-   "fork": false,
-   "stars": 0,
-   "language": "C++",
-   "topics": [
-    "athan",
-    "flatpak",
-    "hijri",
-    "islam",
-    "kde",
-    "namaz",
-    "prayer-times",
-    "qibla",
-    "qt6",
-    "rust"
    ]
   },
   {
