@@ -1,13 +1,13 @@
 {
- "key": "3af18976",
+ "key": "4b06ebf",
  "stars": 11,
- "contributions": 250,
- "repos": 10,
+ "contributions": 293,
+ "repos": 11,
  "followers": 0,
  "languages": [
   [
    "HTML",
-   4211688
+   4253056
   ],
   [
    "C++",
@@ -15,7 +15,7 @@
   ],
   [
    "Python",
-   354147
+   468067
   ],
   [
    "Rust",
@@ -23,11 +23,11 @@
   ],
   [
    "CSS",
-   263647
+   334977
   ],
   [
    "JavaScript",
-   118999
+   210898
   ],
   [
    "C",
@@ -116,11 +116,15 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 1,
     "day": 7,
+    "today": false
+   },
+   {
+    "c": 42,
+    "day": 8,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -128,7 +132,7 @@
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 2,
   "longest": 20
  },
  "pins": [
@@ -267,6 +271,21 @@
     "windows95",
     "xfce",
     "xfce-theme"
+   ]
+  },
+  {
+   "name": "habr",
+   "url": "https://github.com/ikhlasulov/habr",
+   "text": "Архив статей с Хабра и читалка разборов ИИ",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "ai",
+    "archive",
+    "github-pages",
+    "habr",
+    "static-site"
    ]
   },
   {
