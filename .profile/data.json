@@ -1,8 +1,8 @@
 {
- "key": "7111cc72",
+ "key": "9a18a01b",
  "stars": 11,
- "contributions": 284,
- "repos": 10,
+ "contributions": 295,
+ "repos": 12,
  "followers": 0,
  "languages": [
   [
@@ -15,7 +15,7 @@
   ],
   [
    "Python",
-   359459
+   380306
   ],
   [
    "Rust",
@@ -138,13 +138,17 @@
    {
     "c": 4,
     "day": 11,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 11,
+    "day": 12,
+    "today": true
+   }
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 20
  },
  "pins": [
@@ -283,6 +287,38 @@
     "windows95",
     "xfce",
     "xfce-theme"
+   ]
+  },
+  {
+   "name": "dcs-world-linux",
+   "url": "https://github.com/ikhlasulov/dcs-world-linux",
+   "text": "Wine 9.21 + DXVK environment for DCS World 1.2.3 on Linux",
+   "fork": false,
+   "stars": 0,
+   "language": "Shell",
+   "topics": [
+    "dcs-world",
+    "dxvk",
+    "flight-simulator",
+    "gaming",
+    "linux",
+    "wine"
+   ]
+  },
+  {
+   "name": "ka-50-black-shark-linux",
+   "url": "https://github.com/ikhlasulov/ka-50-black-shark-linux",
+   "text": "Wine 9.21 + DXVK environment for DCS: Black Shark / Ka-50 1.0.2 on Linux",
+   "fork": false,
+   "stars": 0,
+   "language": "Shell",
+   "topics": [
+    "dcs",
+    "dxvk",
+    "gaming",
+    "ka-50",
+    "linux",
+    "wine"
    ]
   },
   {
