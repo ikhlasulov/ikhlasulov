@@ -1,13 +1,13 @@
 {
- "key": "9a6bbf07",
+ "key": "27b46d16",
  "stars": 11,
- "contributions": 298,
- "repos": 13,
+ "contributions": 302,
+ "repos": 14,
  "followers": 0,
  "languages": [
   [
    "HTML",
-   4231276
+   4234306
   ],
   [
    "C++",
@@ -15,7 +15,7 @@
   ],
   [
    "Python",
-   380306
+   434137
   ],
   [
    "Rust",
@@ -23,15 +23,15 @@
   ],
   [
    "CSS",
-   290563
+   316284
+  ],
+  [
+   "JavaScript",
+   292526
   ],
   [
    "C",
    207967
-  ],
-  [
-   "JavaScript",
-   152616
   ]
  ],
  "days": [
@@ -126,7 +126,7 @@
     "today": false
    },
    {
-    "c": 2,
+    "c": 6,
     "day": 16,
     "today": true
    },
@@ -276,6 +276,15 @@
     "xfce",
     "xfce-theme"
    ]
+  },
+  {
+   "name": "maktaba",
+   "url": "https://github.com/ikhlasulov/maktaba",
+   "text": "Portable Islamic library: Quran, tafsir, hadiths and prayer guide (Python + SQLite + JSON)",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
   },
   {
    "name": "salaattime-engine",
