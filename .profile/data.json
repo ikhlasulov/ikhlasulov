@@ -1,8 +1,8 @@
 {
- "key": "1d2e30eb",
+ "key": "7ac6c02f",
  "stars": 11,
- "contributions": 308,
- "repos": 14,
+ "contributions": 333,
+ "repos": 15,
  "followers": 0,
  "languages": [
   [
@@ -23,7 +23,7 @@
   ],
   [
    "CSS",
-   328613
+   328717
   ],
   [
    "JavaScript",
@@ -128,15 +128,19 @@
    {
     "c": 12,
     "day": 16,
+    "today": false
+   },
+   {
+    "c": 25,
+    "day": 17,
     "today": true
    },
-   null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 3,
   "longest": 20
  },
  "pins": [
@@ -276,6 +280,15 @@
     "xfce",
     "xfce-theme"
    ]
+  },
+  {
+   "name": "ichlasstadt",
+   "url": "https://github.com/ikhlasulov/ichlasstadt",
+   "text": "Домашняя офлайн-ВМ Ichlasstadt: Windows 7 Enterprise в QEMU, контроль конфигурации и философия",
+   "fork": false,
+   "stars": 0,
+   "language": "Shell",
+   "topics": []
   },
   {
    "name": "maktaba",
