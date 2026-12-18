@@ -1,13 +1,13 @@
 {
- "key": "18d54275",
+ "key": "f04f82cf",
  "stars": 11,
- "contributions": 317,
- "repos": 15,
+ "contributions": 327,
+ "repos": 16,
  "followers": 0,
  "languages": [
   [
    "HTML",
-   4234725
+   4319721
   ],
   [
    "C++",
@@ -15,7 +15,7 @@
   ],
   [
    "Python",
-   434287
+   443336
   ],
   [
    "Rust",
@@ -23,11 +23,11 @@
   ],
   [
    "CSS",
-   328717
+   345139
   ],
   [
    "JavaScript",
-   293892
+   332113
   ],
   [
    "C",
@@ -131,16 +131,20 @@
     "today": false
    },
    {
-    "c": 9,
+    "c": 10,
     "day": 17,
+    "today": false
+   },
+   {
+    "c": 9,
+    "day": 18,
     "today": true
    },
-   null,
    null
   ]
  ],
  "streak": {
-  "current": 3,
+  "current": 4,
   "longest": 20
  },
  "pins": [
@@ -279,6 +283,26 @@
     "windows95",
     "xfce",
     "xfce-theme"
+   ]
+  },
+  {
+   "name": "open-raadsr-web",
+   "url": "https://github.com/ikhlasulov/open-raadsr-web",
+   "text": "Open-source web app for RAADS-R adult autism screening. Pure JavaScript, 80 items, clinical scoring, multilingual and offline-ready.",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": [
+    "asd",
+    "autism",
+    "client-side",
+    "multilingual",
+    "no-dependencies",
+    "offline",
+    "open-source",
+    "privacy-focused",
+    "psychometrics",
+    "screening"
    ]
   },
   {
