@@ -1,7 +1,7 @@
 {
- "key": "2b489124",
+ "key": "51d4fd1e",
  "stars": 11,
- "contributions": 344,
+ "contributions": 348,
  "repos": 17,
  "followers": 0,
  "languages": [
@@ -15,11 +15,11 @@
   ],
   [
    "Python",
-   447760
+   447847
   ],
   [
    "Rust",
-   347480
+   348674
   ],
   [
    "CSS",
@@ -31,47 +31,10 @@
   ],
   [
    "C",
-   220093
+   220346
   ]
  ],
  "days": [
-  [
-   {
-    "c": 1,
-    "day": 29,
-    "today": false
-   },
-   {
-    "c": 6,
-    "day": 30,
-    "today": false
-   },
-   {
-    "c": 4,
-    "day": 1,
-    "today": false
-   },
-   {
-    "c": 5,
-    "day": 2,
-    "today": false
-   },
-   {
-    "c": 11,
-    "day": 3,
-    "today": false
-   },
-   {
-    "c": 15,
-    "day": 4,
-    "today": false
-   },
-   {
-    "c": 10,
-    "day": 5,
-    "today": false
-   }
-  ],
   [
    {
     "c": 0,
@@ -131,24 +94,37 @@
     "today": false
    },
    {
-    "c": 10,
+    "c": 8,
     "day": 17,
     "today": false
    },
    {
-    "c": 10,
+    "c": 3,
     "day": 18,
     "today": false
    },
    {
-    "c": 16,
+    "c": 15,
     "day": 19,
-    "today": true
+    "today": false
    }
+  ],
+  [
+   {
+    "c": 14,
+    "day": 20,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
-  "current": 5,
+  "current": 6,
   "longest": 20
  },
  "pins": [
@@ -290,6 +266,15 @@
    ]
   },
   {
+   "name": "ichlasstadt",
+   "url": "https://github.com/ikhlasulov/ichlasstadt",
+   "text": "Ichlasstadt — домашняя виртуальная машина с русскоязычной Windows Server 2008 R2 Datacenter SP1 в QEMU, полностью изолированная от интернета",
+   "fork": false,
+   "stars": 0,
+   "language": "Shell",
+   "topics": []
+  },
+  {
    "name": "salaat-journal",
    "url": "https://github.com/ikhlasulov/salaat-journal",
    "text": "Native Win32 prayer journal for Windows XP and later",
@@ -324,15 +309,6 @@
     "psychometrics",
     "screening"
    ]
-  },
-  {
-   "name": "ichlasstadt",
-   "url": "https://github.com/ikhlasulov/ichlasstadt",
-   "text": "Домашняя офлайн-ВМ Ichlasstadt: Windows 7 Enterprise в QEMU, контроль конфигурации и философия",
-   "fork": false,
-   "stars": 0,
-   "language": "Shell",
-   "topics": []
   },
   {
    "name": "maktaba",
