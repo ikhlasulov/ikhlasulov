@@ -1,5 +1,5 @@
 {
- "key": "c0de19ba",
+ "key": "27814dd2",
  "stars": 11,
  "contributions": 389,
  "repos": 20,
@@ -133,80 +133,55 @@
  },
  "pins": [
   {
-   "name": "namaz",
-   "url": "https://github.com/ikhlasulov/namaz",
-   "text": "Namaz — prayer times, Qibla and Hijri calendar for Linux (Rust + Qt 6)",
+   "name": "quran-offline",
+   "url": "https://github.com/ikhlasulov/quran-offline",
+   "text": "Священный Коран — офлайн-читалка Корана для Windows XP+",
    "fork": false,
-   "stars": 2,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "isnad-offline",
+   "url": "https://github.com/ikhlasulov/isnad-offline",
+   "text": "Иснад — Хадисы — офлайн-читалка сборников хадисов для Windows XP+",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "salaat-journal",
+   "url": "https://github.com/ikhlasulov/salaat-journal",
+   "text": "Native Win32 prayer journal for Windows XP and later",
+   "fork": false,
+   "stars": 0,
    "language": "C++",
    "topics": [
-    "athan",
-    "flatpak",
-    "hijri",
+    "desktop-app",
     "islam",
-    "kde",
-    "namaz",
+    "prayer",
     "prayer-times",
-    "qibla",
-    "qt6",
-    "rust"
+    "win32",
+    "windows"
    ]
   },
   {
-   "name": "islamic-library",
-   "url": "https://github.com/ikhlasulov/islamic-library",
-   "text": "Offline Quran, hadith collections and prayer lessons for Linux. Rust core + Qt 6 Widgets.",
+   "name": "salaattime-engine",
+   "url": "https://github.com/ikhlasulov/salaattime-engine",
+   "text": "Salaat Time Engine — prayer-time DLL for Salaat Time 3.0 (C + ITL)",
    "fork": false,
    "stars": 0,
-   "language": "C++",
+   "language": "C",
    "topics": [
-    "hadith",
-    "islam",
-    "kde",
-    "linux",
-    "namaz",
-    "offline",
-    "qt6",
-    "quran",
-    "rust"
-   ]
-  },
-  {
-   "name": "predely",
-   "url": "https://github.com/ikhlasulov/predely",
-   "text": "Статическая энциклопедия по книге «Пределы обоснования»",
-   "fork": false,
-   "stars": 0,
-   "language": "HTML",
-   "topics": [
-    "encyclopedia",
-    "github-pages",
-    "godel",
-    "incompleteness",
-    "katex",
-    "logic",
-    "mathematics",
-    "philosophy",
-    "russian",
-    "static-site"
-   ]
-  },
-  {
-   "name": "openrpm-web",
-   "url": "https://github.com/ikhlasulov/openrpm-web",
-   "text": "Open-source web app for Raven's Progressive Matrices IQ testing. Pure JavaScript, responsive design, and accurate scoring algorithm.",
-   "fork": false,
-   "stars": 8,
-   "language": "HTML",
-   "topics": [
-    "client-side",
-    "iq-test",
-    "no-dependencies",
-    "privacy-focused",
-    "psychometrics",
-    "vanilla-javascript",
-    "multilingual",
-    "open-source"
+    "c",
+    "dll",
+    "islamic-tools",
+    "itl",
+    "prayer-times",
+    "salaat-time",
+    "vb6",
+    "windows"
    ]
   }
  ],
