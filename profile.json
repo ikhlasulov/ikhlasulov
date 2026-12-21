@@ -102,7 +102,7 @@
       "isnad-offline",
       "quran-offline",
       "salaat-journal",
-      "ichlasstadt"
+      "salaattime-engine"
     ],
     "overrides": {
       "isnad-offline": {
@@ -120,9 +120,9 @@
         "icon": "favorite",
         "shape": "cookie12"
       },
-      "ichlasstadt": {
-        "text": "Изолированная Windows-среда в QEMU / Isolated Windows environment in QEMU",
-        "icon": "computer",
+      "salaattime-engine": {
+        "text": "Движок расчёта времён намазов (C + ITL) / Prayer-time engine (C + ITL)",
+        "icon": "terminal",
         "shape": "gem"
       }
     },
