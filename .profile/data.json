@@ -1,21 +1,21 @@
 {
- "key": "27814dd2",
+ "key": "7dcf6ba6",
  "stars": 11,
- "contributions": 389,
- "repos": 20,
+ "contributions": 390,
+ "repos": 21,
  "followers": 0,
  "languages": [
   [
    "HTML",
-   4345783
+   4346396
   ],
   [
    "C++",
-   1679830
+   1736221
   ],
   [
    "Python",
-   544186
+   559650
   ],
   [
    "Rust",
@@ -116,7 +116,7 @@
     "today": false
    },
    {
-    "c": 40,
+    "c": 41,
     "day": 21,
     "today": true
    },
@@ -243,6 +243,15 @@
     "xfce",
     "xfce-theme"
    ]
+  },
+  {
+   "name": "win32-common",
+   "url": "https://github.com/ikhlasulov/win32-common",
+   "text": "Shared Win32 C++ base for salaat-journal, quran-offline, isnad-offline and salaat-guide",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
   },
   {
    "name": "salaat-guide",
