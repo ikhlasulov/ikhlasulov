@@ -22,7 +22,7 @@
   "hero": {
     "greeting": "Hi, I’m / Привет, я",
     "name": "ikhlasulov",
-    "subtitle": "Win32 and C++ apps for Windows XP and later. / Приложения на Win32 и C++ для Windows XP и новее.",
+    "subtitle": "Win32 and C++ for Windows XP and later. / Win32 и C++ для Windows XP и новее.",
     "typing": false,
     "avatarShape": "cookie12",
     "chips": [
