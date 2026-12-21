@@ -20,8 +20,8 @@ EXCLUDE = {
     "Makefile", "Dockerfile",
     # web languages that would drown out the desktop projects
     "HTML", "CSS", "JavaScript",
-    # legacy Linux/Rust experiments; profile focuses on C++/Win32 projects
-    "Rust",
+    # build-system languages reported for CMakeLists.txt / meson.build
+    "CMake", "Meson",
 }
 
 API = "https://api.github.com"
