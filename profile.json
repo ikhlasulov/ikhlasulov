@@ -22,34 +22,34 @@
   "hero": {
     "greeting": "Hi, I’m / Привет, я",
     "name": "ikhlasulov",
-    "subtitle": "Linux apps with Rust, Qt and GTK. / Приложения для Linux на Rust, Qt и GTK.",
+    "subtitle": "Win32 and C++ apps for Windows XP and later. / Приложения на Win32 и C++ для Windows XP и новее.",
     "typing": false,
     "avatarShape": "cookie12",
     "chips": [
       {
-        "icon": "terminal",
-        "label": "Linux"
+        "icon": "computer",
+        "label": "Win32"
       },
       {
         "icon": "code",
-        "label": "Open source"
+        "label": "C++"
       }
     ]
   },
   "about": {
-    "title": "Build for Linux / Делаю для Linux",
+    "title": "Build for Windows XP / Делаю для Windows XP",
     "items": [
       {
-        "icon": "apps",
-        "label": "Namaz · prayer times / времена намазов"
+        "icon": "book_2",
+        "label": "Иснад · hadiths / хадисы"
+      },
+      {
+        "icon": "book_2",
+        "label": "Священный Коран · Quran / Коран"
       },
       {
         "icon": "favorite",
-        "label": "OpenRPM · Raven’s matrices / тест Равена"
-      },
-      {
-        "icon": "language",
-        "label": "English + Русский + Bahasa Indonesia"
+        "label": "Salaat Journal · prayers / намазы"
       }
     ]
   },
@@ -60,16 +60,16 @@
         "title": "Desktop / Десктоп",
         "items": [
           {
-            "icon": "terminal",
-            "label": "Rust"
-          },
-          {
             "icon": "code",
-            "label": "Qt 6"
+            "label": "C++17"
           },
           {
             "icon": "computer",
-            "label": "GTK 4"
+            "label": "Win32 / Common Controls"
+          },
+          {
+            "icon": "terminal",
+            "label": "Windows XP+"
           }
         ]
       },
@@ -95,31 +95,31 @@
   "projects": {
     "source": "manual",
     "repos": [
-      "namaz",
-      "islamic-library",
-      "predely",
-      "openrpm-web"
+      "isnad-offline",
+      "quran-offline",
+      "salaat-journal",
+      "ichlasstadt"
     ],
     "overrides": {
-      "namaz": {
-        "text": "Prayer times, Qibla and Hijri calendar for Linux. / Времена намазов, кибла и календарь Хиджры.",
-        "icon": "apps",
-        "shape": "cookie12"
-      },
-      "islamic-library": {
-        "text": "Offline Quran, hadiths and prayer lessons for Linux. / Офлайн Коран, хадисы и уроки намаза.",
+      "isnad-offline": {
+        "text": "Иснад — сборники хадисов для Windows XP+ / Offline hadith reader for Windows XP+",
         "icon": "book_2",
         "shape": "gem"
       },
-      "predely": {
-        "text": "Static encyclopedia, in Russian. / Статическая энциклопедия на русском.",
-        "icon": "terminal",
-        "shape": "gem"
-      },
-      "openrpm-web": {
-        "text": "Raven’s Progressive Matrices in the browser. / Тест Равена в браузере.",
-        "icon": "computer",
+      "quran-offline": {
+        "text": "Коран и тафсир офлайн для Windows XP+ / Offline Quran and tafsir for Windows XP+",
+        "icon": "book_2",
         "shape": "cookie12"
+      },
+      "salaat-journal": {
+        "text": "Журнал намазов и долг када для Windows XP+ / Prayer journal and qada debt for Windows XP+",
+        "icon": "favorite",
+        "shape": "cookie12"
+      },
+      "ichlasstadt": {
+        "text": "Изолированная Windows-среда в QEMU / Isolated Windows environment in QEMU",
+        "icon": "computer",
+        "shape": "gem"
       }
     },
     "empty": "Details in the repository / Подробнее в репозитории",

@@ -2,7 +2,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark-v2-988eb85a.svg"><img src="assets/hero-light-v2-36e901be.svg" width="100%" alt="Hi, I’m / Привет, я ikhlasulov"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark-a1e6515d.svg"><img src="assets/about-light-a7fda6f6.svg" width="100%" alt="Build for Linux / Делаю для Linux"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark-a1e6515d.svg"><img src="assets/about-light-a7fda6f6.svg" width="100%" alt="Build for Windows XP / Делаю для Windows XP"></picture>
 
 <a href="https://github.com/ikhlasulov/namaz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-namaz-dark-3d6b66d4.svg"><img src="assets/project-namaz-light-f46c3522.svg" width="49%" alt="namaz"></picture></a>&nbsp;<a href="https://github.com/ikhlasulov/islamic-library"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-islamic-library-dark-04010850.svg"><img src="assets/project-islamic-library-light-60b3be67.svg" width="49%" alt="islamic-library"></picture></a>
 

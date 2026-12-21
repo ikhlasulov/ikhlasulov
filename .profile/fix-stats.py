@@ -20,6 +20,8 @@ EXCLUDE = {
     "Makefile", "Dockerfile",
     # web languages that would drown out the desktop projects
     "HTML", "CSS", "JavaScript",
+    # legacy Linux/Rust experiments; profile focuses on C++/Win32 projects
+    "Rust",
 }
 
 API = "https://api.github.com"
