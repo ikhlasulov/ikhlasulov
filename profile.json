@@ -22,7 +22,7 @@
   "hero": {
     "greeting": "Hi, I’m / Привет, я",
     "name": "ikhlasulov",
-    "subtitle": "Win32 and C++ for Windows XP and later. / Win32 и C++ для Windows XP и новее.",
+    "subtitle": "Lightweight Win32/C++ apps for Windows XP–11. / Лёгкие Win32/C++ приложения для Windows XP–11.",
     "typing": false,
     "avatarShape": "cookie12",
     "chips": [
@@ -37,7 +37,7 @@
     ]
   },
   "about": {
-    "title": "Build for Windows XP / Делаю для Windows XP",
+    "title": "Free for the sake of Allah / Бесплатно ради Аллаха",
     "items": [
       {
         "icon": "book_2",
@@ -69,7 +69,7 @@
           },
           {
             "icon": "terminal",
-            "label": "Windows XP+"
+            "label": "Windows XP–11"
           }
         ]
       },
@@ -102,17 +102,17 @@
     ],
     "overrides": {
       "isnad-offline": {
-        "text": "Иснад — сборники хадисов для Windows XP+ / Offline hadith reader for Windows XP+",
+        "text": "Иснад — хадисы офлайн для Windows XP–11 / Free offline hadith reader for Windows XP–11",
         "icon": "book_2",
         "shape": "gem"
       },
       "quran-offline": {
-        "text": "Коран и тафсир офлайн для Windows XP+ / Offline Quran and tafsir for Windows XP+",
+        "text": "Коран и тафсир офлайн для Windows XP–11 / Offline Quran and tafsir for Windows XP–11",
         "icon": "book_2",
         "shape": "cookie12"
       },
       "salaat-journal": {
-        "text": "Журнал намазов и долг када для Windows XP+ / Prayer journal and qada debt for Windows XP+",
+        "text": "Журнал намазов и долг када для Windows XP–11 / Prayer journal and qada debt for Windows XP–11",
         "icon": "favorite",
         "shape": "cookie12"
       },

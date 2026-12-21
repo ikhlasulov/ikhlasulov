@@ -2,7 +2,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark-v2-0ac09569.svg"><img src="assets/hero-light-v2-73a71aba.svg" width="100%" alt="Hi, I’m / Привет, я ikhlasulov"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark-c70d9b48.svg"><img src="assets/about-light-fc9ed845.svg" width="100%" alt="Build for Windows XP / Делаю для Windows XP"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark-c70d9b48.svg"><img src="assets/about-light-fc9ed845.svg" width="100%" alt="Free for the sake of Allah / Бесплатно ради Аллаха"></picture>
 
 <a href="https://github.com/ikhlasulov/isnad-offline"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-isnad-offline-dark-e6b120a2.svg"><img src="assets/project-isnad-offline-light-7a80f674.svg" width="49%" alt="isnad-offline"></picture></a>&nbsp;<a href="https://github.com/ikhlasulov/quran-offline"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-quran-offline-dark-1a1fb631.svg"><img src="assets/project-quran-offline-light-2646a1ac.svg" width="49%" alt="quran-offline"></picture></a>
 
