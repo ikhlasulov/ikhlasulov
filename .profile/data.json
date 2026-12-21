@@ -1,21 +1,21 @@
 {
- "key": "bfcdfb84",
+ "key": "c0de19ba",
  "stars": 11,
- "contributions": 388,
- "repos": 19,
+ "contributions": 389,
+ "repos": 20,
  "followers": 0,
  "languages": [
   [
    "HTML",
-   4319877
+   4345783
   ],
   [
    "C++",
-   1460424
+   1679830
   ],
   [
    "Python",
-   526231
+   544186
   ],
   [
    "Rust",
@@ -27,11 +27,11 @@
   ],
   [
    "JavaScript",
-   332287
+   332286
   ],
   [
    "C",
-   225828
+   228375
   ]
  ],
  "days": [
@@ -116,7 +116,7 @@
     "today": false
    },
    {
-    "c": 39,
+    "c": 40,
     "day": 21,
     "today": true
    },
@@ -267,6 +267,22 @@
     "windows95",
     "xfce",
     "xfce-theme"
+   ]
+  },
+  {
+   "name": "salaat-guide",
+   "url": "https://github.com/ikhlasulov/salaat-guide",
+   "text": "Salaat Guide — пошаговое руководство по намазу для Windows XP+ (native Win32, C++17)",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": [
+    "cpp17",
+    "islam",
+    "namaz",
+    "offline",
+    "win32",
+    "windows-xp"
    ]
   },
   {
