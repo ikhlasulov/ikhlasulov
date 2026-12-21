@@ -22,7 +22,7 @@
   "hero": {
     "greeting": "Hi, I’m / Привет, я",
     "name": "ikhlasulov",
-    "subtitle": "Lightweight Win32/C++ apps for Windows XP–11. / Лёгкий Win32/C++ софт для XP–11.",
+    "subtitle": "Win32/C++: Windows XP–11; Linux. / Win32/C++: XP–11 и Linux.",
     "typing": false,
     "avatarShape": "cookie12",
     "chips": [
@@ -69,7 +69,7 @@
           },
           {
             "icon": "terminal",
-            "label": "Windows XP–11"
+            "label": "Windows XP–11 · Linux"
           }
         ]
       },
