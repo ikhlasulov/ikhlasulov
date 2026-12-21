@@ -37,7 +37,7 @@
     ]
   },
   "about": {
-    "title": "Free for the sake of Allah / Бесплатно ради Аллаха",
+    "title": "Developer & thinker / Разработчик и мыслитель",
     "items": [
       {
         "icon": "book_2",
@@ -50,6 +50,10 @@
       {
         "icon": "favorite",
         "label": "Salaat Journal · prayers / намазы"
+      },
+      {
+        "icon": "code",
+        "label": "Пределы обоснования · logic / философия"
       }
     ]
   },
