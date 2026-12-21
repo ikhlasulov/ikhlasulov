@@ -81,7 +81,8 @@ def rebuild(svg: str, label: str, langs, colors, text_fill, palette):
         return svg
 
     total = sum(size for _, size in langs)
-    spare = [color for color in palette if color not in set(colors.values())]
+    kept = {colors[name] for name, _ in langs if name in colors}
+    spare = [color for color in palette if color not in kept]
     used = []
     for name, _ in langs:
         color = colors.get(name)
