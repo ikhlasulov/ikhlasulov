@@ -37,9 +37,15 @@ def fix(name: str) -> bool:
     touched = False
 
     # 1. remove the background-coloured copy that sits on top of the rim
+    clip = re.search(r'<clipPath id="ava">\s*<path d="([^"]+)"', text)
+    clip_d = clip.group(1) if clip else None
+
     def drop_pale(match: re.Match) -> str:
         nonlocal touched
-        b = bounds(match.group(2))
+        d = match.group(2)
+        if d == clip_d:
+            return match.group(0)
+        b = bounds(d)
         has_fill = "fill=" in match.group(1) or "fill=" in match.group(3)
         if b and has_fill and 40 < b[0] < 60 and 192 < b[2] - b[0] < 212:
             touched = True
@@ -49,8 +55,6 @@ def fix(name: str) -> bool:
     text = re.sub(r'<path([^>]*)d="([^"]+)"([^>]*)/>', drop_pale, text)
 
     # 2. rebuild the coloured shape from the avatar cut-out and freeze it
-    clip = re.search(r'<clipPath id="ava">\s*<path d="([^"]+)"', text)
-    clip_d = clip.group(1) if clip else None
 
     def make_static(match: re.Match) -> str:
         nonlocal touched
