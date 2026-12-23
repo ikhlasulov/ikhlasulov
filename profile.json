@@ -165,6 +165,12 @@
         "label": "Repositories / Репозитории",
         "url": "https://github.com/ikhlasulov?tab=repositories",
         "style": "tonal"
+      },
+      {
+        "icon": "computer",
+        "label": "Legacy / Старые браузеры",
+        "url": "https://ikhlasulov.github.io/predely-legacy/",
+        "style": "tonal"
       }
     ]
   }
