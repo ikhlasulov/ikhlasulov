@@ -1,13 +1,13 @@
 {
- "key": "7eb3fba6",
+ "key": "16fd52e4",
  "stars": 11,
- "contributions": 514,
- "repos": 21,
+ "contributions": 522,
+ "repos": 22,
  "followers": 0,
  "languages": [
   [
    "HTML",
-   4345676
+   7834636
   ],
   [
    "C++",
@@ -15,19 +15,19 @@
   ],
   [
    "Python",
-   561997
+   577377
+  ],
+  [
+   "CSS",
+   394439
+  ],
+  [
+   "JavaScript",
+   367970
   ],
   [
    "Rust",
    349099
-  ],
-  [
-   "CSS",
-   345139
-  ],
-  [
-   "JavaScript",
-   332286
   ],
   [
    "C",
@@ -126,7 +126,7 @@
     "today": false
    },
    {
-    "c": 22,
+    "c": 30,
     "day": 23,
     "today": true
    },
@@ -251,6 +251,15 @@
     "xfce",
     "xfce-theme"
    ]
+  },
+  {
+   "name": "predely-legacy",
+   "url": "https://github.com/ikhlasulov/predely-legacy",
+   "text": "Legacy-версия энциклопедии «Пределы обоснования» для Internet Explorer 11 и устаревших браузеров",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
   },
   {
    "name": "win32-common",
