@@ -1,13 +1,13 @@
 {
- "key": "225e61ba",
+ "key": "7eb3fba6",
  "stars": 11,
- "contributions": 492,
+ "contributions": 514,
  "repos": 21,
  "followers": 0,
  "languages": [
   [
    "HTML",
-   4346396
+   4345676
   ],
   [
    "C++",
@@ -15,11 +15,11 @@
   ],
   [
    "Python",
-   562724
+   561997
   ],
   [
    "Rust",
-   348674
+   349099
   ],
   [
    "CSS",
@@ -123,16 +123,20 @@
    {
     "c": 102,
     "day": 22,
+    "today": false
+   },
+   {
+    "c": 22,
+    "day": 23,
     "today": true
    },
-   null,
    null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 8,
+  "current": 9,
   "longest": 20
  },
  "pins": [
