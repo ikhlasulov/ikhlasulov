@@ -8,6 +8,7 @@ on:
     paths:
       - profile.json
       - .profile/icons.json
+      - .profile/fix-*.py
       - .github/workflows/expressive-profile.yml
 permissions:
   contents: write
