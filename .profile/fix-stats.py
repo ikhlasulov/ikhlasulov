@@ -28,14 +28,14 @@ API = "https://api.github.com"
 
 
 def get(url: str):
-    req = urllib.request.Request(
-        url,
-        headers={
-            "Authorization": f"Bearer {os.environ.get('GITHUB_TOKEN', '')}",
-            "Accept": "application/vnd.github+json",
-            "User-Agent": "ikhlasulov-profile",
-        },
-    )
+    headers = {
+        "Accept": "application/vnd.github+json",
+        "User-Agent": "ikhlasulov-profile",
+    }
+    token = os.environ.get("GITHUB_TOKEN")
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    req = urllib.request.Request(url, headers=headers)
     with urllib.request.urlopen(req, timeout=30) as response:
         return json.load(response)
 
