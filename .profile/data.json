@@ -1,7 +1,7 @@
 {
- "key": "ebfb6024",
+ "key": "bd150c37",
  "stars": 12,
- "contributions": 600,
+ "contributions": 595,
  "repos": 22,
  "followers": 0,
  "languages": [
@@ -15,7 +15,7 @@
   ],
   [
    "Python",
-   585809
+   585858
   ],
   [
    "CSS",
@@ -23,7 +23,7 @@
   ],
   [
    "JavaScript",
-   368365
+   368476
   ],
   [
    "Rust",
@@ -74,7 +74,7 @@
   ],
   [
    {
-    "c": 15,
+    "c": 9,
     "day": 20,
     "today": false
    },
@@ -89,7 +89,7 @@
     "today": false
    },
    {
-    "c": 33,
+    "c": 28,
     "day": 23,
     "today": false
    },
@@ -99,7 +99,7 @@
     "today": false
    },
    {
-    "c": 7,
+    "c": 6,
     "day": 25,
     "today": false
    },
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 16,
+    "c": 14,
     "day": 27,
     "today": false
    },
@@ -121,22 +121,26 @@
     "today": false
    },
    {
-    "c": 7,
+    "c": 6,
     "day": 29,
     "today": false
    },
    {
     "c": 6,
     "day": 30,
+    "today": false
+   },
+   {
+    "c": 10,
+    "day": 31,
     "today": true
    },
-   null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 16,
+  "current": 17,
   "longest": 20
  },
  "pins": [
@@ -253,6 +257,15 @@
    ]
   },
   {
+   "name": "ichlasstadt",
+   "url": "https://github.com/ikhlasulov/ichlasstadt",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Roff",
+   "topics": []
+  },
+  {
    "name": "predely-legacy",
    "url": "https://github.com/ikhlasulov/predely-legacy",
    "text": "Legacy-версия энциклопедии «Пределы обоснования» для Internet Explorer 11 и устаревших браузеров",
@@ -302,15 +315,6 @@
    "fork": false,
    "stars": 0,
    "language": "C++",
-   "topics": []
-  },
-  {
-   "name": "ichlasstadt",
-   "url": "https://github.com/ikhlasulov/ichlasstadt",
-   "text": "Ichlasstadt — домашняя виртуальная машина с русскоязычной Windows Server 2008 R2 Datacenter SP1 в QEMU, полностью изолированная от интернета",
-   "fork": false,
-   "stars": 0,
-   "language": "Shell",
    "topics": []
   },
   {
